@@ -86,3 +86,70 @@ $(document).ready(function() {
     });
     
 });
+
+
+
+/* -------------------------------------------- */
+/* PUBLICATION FILTERS                          */
+/* -------------------------------------------- */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const buttons = document.querySelectorAll(
+        ".publication-filter"
+    );
+
+    const publications = document.querySelectorAll(
+        ".publication-entry"
+    );
+
+    const groups = document.querySelectorAll(
+        ".publication-group"
+    );
+
+    buttons.forEach(function (button) {
+
+        button.addEventListener("click", function () {
+
+            const filter = button.dataset.filter;
+
+            // Update selected filter button
+
+            buttons.forEach(function (item) {
+                item.classList.remove("active");
+                item.setAttribute("aria-pressed", "false");
+            });
+
+            button.classList.add("active");
+            button.setAttribute("aria-pressed", "true");
+
+            // Show matching publications
+
+            publications.forEach(function (paper) {
+
+                const matches =
+                    filter === "all" ||
+                    paper.dataset.type === filter;
+
+                paper.hidden = !matches;
+
+            });
+
+            // Hide years with no matching publications
+
+            groups.forEach(function (group) {
+
+                const visiblePapers = group.querySelectorAll(
+                    ".publication-entry:not([hidden])"
+                );
+
+                group.hidden = visiblePapers.length === 0;
+
+            });
+
+        });
+
+    });
+
+});
+
