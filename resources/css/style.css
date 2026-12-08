@@ -532,3 +532,33 @@ footer .col {
     }
 }
 
+
+/* -------------------------------------------- */
+/* SERVICES PAGE                                */
+/* -------------------------------------------- */
+
+.academic-review-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.academic-review-list .academic-item {
+    margin-bottom: 0;
+    padding: 15px 20px;
+}
+
+.academic-review-list .academic-title {
+    margin-bottom: 0;
+}
+
+/* Mobile responsiveness */
+
+@media only screen and (max-width: 767px) {
+
+    .academic-review-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+
