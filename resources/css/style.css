@@ -673,5 +673,29 @@ footer .col {
     }
 }
 
+/* ========================================== */
+/* CLICKABLE PUBLICATION TITLES               */
+/* ========================================== */
+
+.publication-entry .academic-title a:link,
+.publication-entry .academic-title a:visited {
+    color: #e67e22;
+    text-decoration: none;
+    border-bottom: none;
+    padding: 0;
+    transition: color 0.2s;
+}
+
+.publication-entry .academic-title a:hover,
+.publication-entry .academic-title a:active {
+    color: #cf6d17;
+    text-decoration: underline;
+}
+
+.publication-entry .academic-title a:focus-visible {
+    outline: 2px solid #e67e22;
+    outline-offset: 4px;
+}
+
 
 
