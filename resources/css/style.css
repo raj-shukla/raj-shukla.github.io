@@ -485,3 +485,50 @@ footer .col {
     }
 }
 
+/* -------------------------------------------- */
+/* TEACHING PAGE                                */
+/* -------------------------------------------- */
+
+.academic-group {
+    margin-bottom: 35px;
+}
+
+.academic-group:last-child {
+    margin-bottom: 0;
+}
+
+.academic-group-title {
+    font-size: 120%;
+    font-weight: 400;
+    color: #555;
+    text-transform: none;
+    letter-spacing: 0;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.academic-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.academic-details .academic-role {
+    margin-bottom: 0;
+}
+
+@media only screen and (max-width: 767px) {
+
+    .academic-group-title {
+        font-size: 110%;
+    }
+
+    .academic-details {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
